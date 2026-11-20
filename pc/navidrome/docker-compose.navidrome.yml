@@ -23,6 +23,8 @@ services:
       ND_LASTFM_SECRET: ${LASTFM_SECRET}
       ND_ENABLESHARING: "true"
       ND_DEFAULTSHAREEXPIRATION: 8760h
+      ND_PLUGINS_ENABLED: "true"
+      ND_PLUGINS_AUTORELOAD: "true"
       ND_BASEURL: https://navidrome.m3v.dev
       ND_PORT: "4533"
     volumes:

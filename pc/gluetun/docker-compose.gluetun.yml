@@ -19,7 +19,8 @@ services:
     labels:
       com.centurylinklabs.watchtower.enable: "true"
     environment:
-      DNS_UPSTREAM_PLAIN_ADDRESSES: 1.1.1.1:53
+      DNS_UPSTREAM_RESOLVER_TYPE: dot
+      DNS_UPSTREAM_RESOLVERS: cloudflare,google
       VPN_SERVICE_PROVIDER: private internet access
       SERVER_REGIONS: ${SERVER_REGIONS}
       UPDATER_PERIOD: 24h
